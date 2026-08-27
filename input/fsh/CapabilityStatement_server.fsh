@@ -2,7 +2,7 @@ Instance: CapabilityStatementTWNHIBASEServer
 InstanceOf: CapabilityStatement
 Usage: #definition
 * url = "https://nhicore.nhi.gov.tw/base/CapabilityStatement/CapabilityStatementTWNHIBASEServer"
-* version = "0.0.1"
+* version = "1.0.0"
 * name = "CapabilityStatementTWNHIBASEServer"
 * title = "臺灣健保署基礎-伺服端(TWNHIBASE Server)"
 * status = #active
@@ -179,7 +179,7 @@ Usage: #definition
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
     <h2 id=\"title\">臺灣健保署基礎-伺服端(TWNHIBASE Server)</h2>
     <ul>
-        <li>實作指引版本：0.0.1</li>
+        <li>實作指引版本：1.0.0</li>
         <li>FHIR版本：4.0.1</li>
         <li>支援格式：<code>json</code></li>
         <li>發佈日：2025-11-07</li>
