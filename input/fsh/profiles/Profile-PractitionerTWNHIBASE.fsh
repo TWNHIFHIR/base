@@ -2,6 +2,7 @@ Profile:        PractitionerTWNHIBASE
 Parent:         https://twcore.mohw.gov.tw/ig/twcore/StructureDefinition/Practitioner-twcore
 Id:             Practitioner-twnhibase
 Title:          "醫事人員-Practitioner TWNHIBASE"
+Description:    "此醫事人員-Practitioner TWNHIBASE Profile說明本IG如何進一步定義臺灣核心-健康照護服務提供者(TW Core Practitioner) Profile以呈現健保署基礎之醫師基本資料"
 
 * identifier 1..2
 * identifier ^slicing.rules = #closed
