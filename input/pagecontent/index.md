@@ -61,18 +61,9 @@
         </tr>
     </thead>
     <tbody>
-		<tr>
-            <td>作者-IG</td>
-            <td>林伃瑤</td>
-            <td rowspan="3" style="vertical-align: middle;">資拓宏宇</td>
-        </tr>        
         <tr>
             <td>作者-IG</td>
-            <td>曾鈺珈</td>
-        </tr>
-		<tr>
-            <td>作者-IG</td>
-            <td>李奇安</td>
+            <td colspan="2">資拓宏宇國際股份有限公司</td>
         </tr>
         <tr>
             <td>貢獻者-IG</td>
