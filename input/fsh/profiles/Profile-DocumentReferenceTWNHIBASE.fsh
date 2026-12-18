@@ -7,7 +7,7 @@ Description:    "此文件參照-DocumentReference TWNHIBASE Profile說明本IG�
 * category 1..1
 * category.coding 1..1
 * category.coding.code 1..1
-* category from NHIPDFType
+* category from https://fhir.nhi.gov.tw/nhi_tsfhir/ValueSet/nhi-pdf-type
 * content.attachment MS 
 * content.attachment.url 1..1 MS
 * content.attachment obeys UploadContent

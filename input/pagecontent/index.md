@@ -1,4 +1,122 @@
+<div class="bg-danger" style="ol { counter-reset: item } li { display: block } li:before { content: counters（item, ">
+<p><b>請注意</b>：您目前所看到的IG為持續建置(ci-build)版，主要依據實作者及健保署端的業務需求即時調整V1.0.0版內容，因而會比健保署的IG版本V1.0.0(https://nhicore.nhi.gov.tw/base/)內容新，僅供未來想以最新版本規格進行資料上傳的人員參考，下次更新版本號時間預計為116年1月4日上午10點至12點，屆時才會調整相應版本的健保署FHIR伺服器規格。<br/>
+<br/>
+<b>醫院實作時請以V1.0.0為主進行實例驗證，目前健保署端的伺服器採用V1.0.0版規格。</b></p>
+</div>
+<br/>
 
+<div class="bg-warning" style="ol { counter-reset: item } li { display: block } li:before { content: counters（item, ">
+因考量實作需求，於2026/12/18異動以下內容：
+<ol>  
+        <li>
+            以下值集已調整為引用
+            <a href="https://fhir.nhi.gov.tw/nhiTS/vs/valueset.jsp">健保署專門術語平臺</a>所提供之值集及代碼系統。請實作者留意，<span style="color: red;">若既有實例中有使用到相關值集，須同步檢查並調整對應的代碼系統（system）。</span>
+            <ol>
+                <li>
+                    <strong>LOINC-健保事前審查-基因檢測代碼值集</strong>
+                    <div style="margin-left: 20px;">
+                        • 適用欄位：
+                        <a href="StructureDefinition-Observation-diagnostic-twnhibase.html">基因檢測代碼</a>
+                    </div>
+                </li>
+                <li>
+                    <strong>LOINC-健保署-基因檢測檢體類型值集</strong>
+                    <div style="margin-left: 20px;">
+                        • 適用欄位：
+                        <a href="StructureDefinition-Specimen-twnhibase.html">基因檢測檢體類型</a>
+                    </div>
+                </li>
+                <li>
+                    <strong>LOINC-健保事前審查-基因突變類型值集</strong>
+                    <div style="margin-left: 20px;">
+                        • 適用欄位：
+                        <a href="StructureDefinition-Observation-diagnostic-twnhibase.html">基因突變類型</a>
+                        <div style="margin-top: 5px;">
+                            • 代碼系統異動：
+                            <div style="margin-left: 20px;">
+                                異動前：<code>https://nhicore.nhi.gov.tw/nhibase/CodeSystem/inca-osiris</code><br>
+                                異動後：<code>https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/inca-osiris</code>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <strong>NHI-健保事前審查-申報類別值集</strong>
+                    <div style="margin-left: 20px;">
+                        • 適用欄位：
+                        <a href="StructureDefinition-Claim-twnhibase.html">申報類別</a>
+                        <div style="margin-top: 5px;">
+                            • 代碼系統異動：
+                            <div style="margin-left: 20px;">
+                                異動前：<code>https://nhicore.nhi.gov.tw/nhibase/CodeSystem/nhi-apply-type</code><br>
+                                異動後：<code>https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-apply-type</code>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <strong>NHI-健保事前審查-特約醫事機構值集</strong>
+                    <div style="margin-left: 20px;">
+                        • 適用欄位：
+                        <a href="StructureDefinition-Organization-twnhibase.html">醫事機構代碼</a>
+                        <div style="margin-top: 5px;">
+                            • 代碼系統異動：
+                            <div style="margin-left: 20px;">
+                                異動前：<code>https://nhicore.nhi.gov.tw/nhibase/CodeSystem/organization-identifier-tw</code><br>
+                                異動後：<code>https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/organization-identifier-tw</code>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <strong>NHI-健保事前審查-文件類型值集</strong>
+                    <div style="margin-left: 20px;">
+                        • 適用欄位：
+                        <a href="StructureDefinition-DocumentReference-twnhibase.html">DocumentReference.category</a>
+                        <div style="margin-top: 5px;">
+                            • 代碼系統異動：
+                            <div style="margin-left: 20px;">
+                                異動前：<code>https://nhicore.nhi.gov.tw/nhibase/CodeSystem/nhi-pdf-type</code><br>
+                                異動後：<code>https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-pdf-type</code>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <strong>NHI-健保事前審查-補充資訊類別值集</strong>
+                    <div style="margin-left: 20px;">
+                        • 適用欄位：
+                        <a href="StructureDefinition-Claim-twnhibase.html">Claim.supportingInfo.category</a>、
+                        <a href="StructureDefinition-Observation-diagnostic-twnhibase.html">Observation.category</a>
+                        <div style="margin-top: 5px;">
+                            • 代碼系統異動：
+                            <div style="margin-left: 20px;">
+                                異動前：<code>https://nhicore.nhi.gov.tw/nhibase/CodeSystem/nhi-supporting-info-type</code><br>
+                                異動後：<code>https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-supporting-info-type</code>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <strong>NHI-健保事前審查-申請案件類別值集</strong>
+                    <div style="margin-left: 20px;">
+                        • 適用欄位：
+                        <a href="StructureDefinition-Claim-twnhibase.html">申請案件類別</a>
+                        <div style="margin-top: 5px;">
+                            • 代碼系統異動：
+                            <div style="margin-left: 20px;">
+                                異動前：<code>https://nhicore.nhi.gov.tw/nhibase/CodeSystem/nhi-tmhb-type</code><br>
+                                異動後：<code>https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-tmhb-type</code>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ol>
+        </li>
+    </ol>
+    請留意這些異動，以避免影響您的實作。
+</div>
+<br/>
 ### 專案介紹
 <div  style="padding-left: 10px;"> 
 
@@ -10,7 +128,7 @@
 
 <div  style="padding-left: 10px;"> 
 
-<p>衛生福利部中央健康保險署配合賴總統於健康台灣之「國家癌症防治計畫」政策，推動NGS申報資料收載、癌症重大傷病申請、癌藥事前審查申請及癌症個案療效追蹤等癌症醫療資訊之數位轉型，並以HL7 FHIR為核心技術架構，陸續建置「臺灣健保癌症用藥事前審查實作指引（TWPAS IG）」、「臺灣重大傷病實作指引（TWCI IG）」及「臺灣次世代基因定序檢測實作指引（TWNGS IG）」等三項實作指引，期透過資料有效互通，達成以病人為中心之完整照護。</p>
+<p>衛生福利部中央健康保險署配合賴總統於健康台灣之「國家癌症防治計畫」政策，推動NGS申報資料收載、癌症重大傷病申請、癌藥事前審查申請及癌症個案療效追蹤等癌症醫療資訊之數位轉型，並以HL7 FHIR為核心技術架構，陸續建置「臺灣健保癌症用藥事前審查實作指引（TWnhibase IG）」、「臺灣重大傷病實作指引（TWCI IG）」及「臺灣次世代基因定序檢測實作指引（TWNGS IG）」等三項實作指引，期透過資料有效互通，達成以病人為中心之完整照護。</p>
 <p>為確保健保署各實作指引間之資料結構一致、欄位定義共用、命名規則統一，並促進跨情境資料交換與延展應用，健保署建立「臺灣健保署基礎實作指引（TWNHIBASE IG）」作為所有實作指引之共同基礎。TWNHIBASE IG整合健保署各業務情境中重複出現之共通欄位與結構，統一定義共用的FHIR Profiles與專門術語，以提升資料重用性與一致性，透過本指引，健保署可提供統一且可延展的資料架構，供各情境實作指引引用與擴充，降低重複開發與維護成本，並推動健保資料交換標準化與智慧醫療生態系的長期發展，期以強化資料整合與應用能量，建構完善的精準醫療環境，提升醫療照護之效率與品質。</p>
 </div>
 

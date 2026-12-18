@@ -1,15 +1,10 @@
 {
     "package-id" : "tw.gov.mohw.nhi.base",
-    "version" : "1.0.0",
-    "path" : "https://nhicore.nhi.gov.tw/base/1.0.0",
+    "version" : "1.1.0",
+    "path" : "https://nhicore.nhi.gov.tw/base/1.1.0",
     "mode" : "milestone",
     "status" : "release",
     "sequence" : "Releases",
-    "first" : true,
-    "title" : "臺灣健保署基礎實作指引(TWNHIBASE IG)",
-    "ci-build" : "https://build.fhir.org/ig/TWNHIFHIR/base",
-    "category" : "TWNHI Base",
-    "introduction" : "第一個官方發布版本",
-    "desc" : "第一版",
-    "descmd" : "第一版"
+    "desc" : "連接NHI Terminology Server",
+    "descmd" : "連接NHI Terminology Server"
   }

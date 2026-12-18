@@ -6,10 +6,10 @@ Description:    "此醫事機構-Organization TWNHIBASE Profile說明本IG如何
 * identifier 1..1
 * identifier.value 1..1
 * identifier ^short = "醫事機構代碼"
-* identifier.value from NHIOrganization
-* identifier.system = "https://nhicore.nhi.gov.tw/base/CodeSystem/organization-identifier-tw"
+* identifier.value from https://fhir.nhi.gov.tw/nhi_tsfhir/ValueSet/nhi-organization
+* identifier.system = "https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/organization-identifier-tw"
 * identifier.system 1..1
-* identifier.system ^example[0].valueUri = "https://nhicore.nhi.gov.tw/base/CodeSystem/organization-identifier-tw"
+* identifier.system ^example[0].valueUri = "https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/organization-identifier-tw"
 * identifier.value ^example[0].valueString = "0101090517"
 
 Profile:        OrganizationGeneTWNHIBASE

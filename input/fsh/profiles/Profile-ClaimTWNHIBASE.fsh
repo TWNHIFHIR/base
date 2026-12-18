@@ -8,13 +8,13 @@ Description:    "此事前審查-Claim TWNHIBASE Profile說明本IG如何進一�
 * provider 1..1
 * provider only Reference(OrganizationTWNHIBASE)
 * subType 1..1
-* subType from NHIApplyType
+* subType from https://fhir.nhi.gov.tw/nhi_tsfhir/ValueSet/nhi-apply-type
 * subType.coding 1..1
 * subType.coding.system 1..1
-* subType.coding.system = "https://nhicore.nhi.gov.tw/base/CodeSystem/nhi-apply-type"
+* subType.coding.system = "https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-apply-type"
 * subType.coding.code 1..1
 * subType.coding.code ^short = "申報類別，1:送核 | 2:送核補件 | 3:申復 | 4:爭議審議 | 5:申復補件 。"
-* priority from NHITMHBType
+* priority from https://fhir.nhi.gov.tw/nhi_tsfhir/ValueSet/nhi-tmhb-type
 * patient only Reference(PatientTWNHIBASE)
 * diagnosis 1.. MS
 * diagnosis.diagnosis[x] MS
@@ -42,11 +42,11 @@ Description:    "此事前審查-Claim TWNHIBASE Profile說明本IG如何進一�
 * supportingInfo ^slicing.discriminator.type = #value
 * supportingInfo ^slicing.discriminator.path = "category"
 * supportingInfo ^slicing.rules = #open
-* supportingInfo.category from NHIPASSupportingInfoType
+* supportingInfo.category from https://fhir.nhi.gov.tw/nhi_tsfhir/ValueSet/nhi-supporting-info-type
 * supportingInfo contains
     geneInfo 0..*
 * supportingInfo[geneInfo] ^short = "基因資訊"
-* supportingInfo[geneInfo].category = NHIPASSupportingInfoTypeCodes#geneInfo
+* supportingInfo[geneInfo].category = https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-supporting-info-type#geneInfo
 * supportingInfo[geneInfo].timing[x] ..0
 * supportingInfo[geneInfo].value[x] 1.. MS
 * supportingInfo[geneInfo].value[x] only Reference(ObservationDiagnosticTWNHIBASE)
