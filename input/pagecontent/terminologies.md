@@ -11,7 +11,7 @@
 - [NHI-健保署-文件類型值集](https://fhir.nhi.gov.tw/nhiTS/vs/valuesetRead.jsp?id=nhi-pdf-type)
 - [NHI-健保署-補充資訊類別值集](https://fhir.nhi.gov.tw/nhiTS/vs/valuesetRead.jsp?id=nhi-supporting-info-type)
 - [NHI-健保署-申請案件類別值集](https://fhir.nhi.gov.tw/nhiTS/vs/valuesetRead.jsp?id=nhi-tmhb-type)
-- [LOINC-健保署-基因檢測檢體類型值集](https://fhir.nhi.gov.tw/nhiTS/vs/valuesetRead.jsp?id=specime-type)
+- [LOINC-健保署-基因檢測檢體類型值集](https://fhir.nhi.gov.tw/nhiTS/vs/valuesetRead.jsp?id=specimen-type)
 
 ### 代碼系統(Code Systems)
 
